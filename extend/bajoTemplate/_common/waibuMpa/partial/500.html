@@ -4,7 +4,7 @@
       <c:heading type="1-display" text="color:danger">500</c:heading>
       <c:heading type="6-display" text="color:danger"><%= _t('internalServerError') %></c:heading>
       <c:div padding="top-5">
-        <%= _t('internalServerErrorDesc') %>
+        <%= error.forceShowMessage ? error.message : _t('internalServerErrorDesc') %>
       </c:div>
     </c:div>
   </c:card-body>
