@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-11-15
+
+- [2.8.0] Add templates
+
 ## 2026-07-28
 
 - [2.7.1] Bug fix in `500.html` partial
