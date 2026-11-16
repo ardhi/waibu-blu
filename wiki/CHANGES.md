@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-11-16
+
+- [2.8.2] Bug fix in menu pages
+
 ## 2026-11-15
 
 - [2.8.0] Add templates
