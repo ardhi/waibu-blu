@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-11-28
+
+- [2.9.0] Update on default layouts
+
 ## 2026-11-16
 
 - [2.8.2] Bug fix in menu pages
