@@ -24,6 +24,14 @@ body:not([data-bs-theme="dark"]) {
   background-color: var(--bs-dark-bg-subtle);
 }
 
+body:not([data-bs-theme="dark"]) .top-navbar {
+  background-color: var(--blu-color-header);
+}
+
+[data-bs-theme="dark"] .top-navbar {
+  background-color: var(--bs-black);
+}
+
 [data-bs-theme="dark"] .card {
   background-color: var(--bs-dark-bg-subtle);
 }
