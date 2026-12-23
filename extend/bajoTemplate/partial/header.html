@@ -1,0 +1,30 @@
+<c:div position="type:sticky-top" margin="bottom:5" class="header">
+  <c:div class="top-navbar">
+    <c:container>
+      <c:navbar expandable shadow="none" mobile-only>
+        <div id="navbar-brand">
+          <a href="/" class="navbar-brand" >
+            <c:img src="waibuMpa:/logo/default?type=med<%= _meta.darkMode ? '' : '-light' %>" height="40" display="type:none type:block-md"/>
+            <c:img src="waibuMpa:/logo/default?type=<%= _meta.darkMode ? '' : 'light' %>" height="40" display="type:none-md"/>
+          </a>
+        </div>
+        <div id="navbar-start">
+          <!-- include waibuBootstrap.partial:/menu.html|{ "forceText": true } -->
+        </div>
+        <div id="navbar-end">
+          <% if (_hasPlugin('sumba')) { %>
+          <c:btn href="waibuAdmin:/" color="danger" t:content="waibuAdmin" />
+          <% } %>
+          <c:div flex="justify-content:start">
+            <c:nav-dropdown-darkmode margin="end:3 end:0-md" dropdown-menu-dir="end" <% if (!_meta.darkMode) { %>text="color:light"<% } %> />
+            <c:nav-dropdown-language margin="end:3 end:0-md" dropdown-menu-dir="end" <% if (!_meta.darkMode) { %>text="color:light"<% } %> />
+            <c:nav-toggle-fullscreen <% if (!_meta.darkMode) { %>text="color:light"<% } %>/>
+          </c:div>
+        </div>
+      </c:navbar>
+    </c:container>
+  </c:div>
+  <c:container>
+    <!-- include waibuBlu.partial:/menubar.html -->
+  </c:container>
+</c:div>

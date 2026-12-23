@@ -1,0 +1,10 @@
+<c:navbar class="main-navbar" rounded border margin="bottom:5" display="type:flex-md type:none" style="top:27px" shadow>
+  <div id="navbar-start">
+    <!-- include waibuBootstrap.partial:/menu.html -->
+  </div>
+  <% if (_hasPlugin('sumba')) { %>
+  <div id="navbar-end">
+    <c:sumba-nav-dropdown-user title dropdown-menu-dir="end" no-admin-link/>
+  </div>
+  <% } %>
+</c:navbar>
